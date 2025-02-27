@@ -1,0 +1,761 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F02AFE0B2D340BAC003FF902 /* HabitPalProjectApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02AFE0A2D340BAC003FF902 /* HabitPalProjectApp.swift */; };
+		F02AFE0D2D340BAC003FF902 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02AFE0C2D340BAC003FF902 /* ContentView.swift */; };
+		F02AFE0F2D340BAE003FF902 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F02AFE0E2D340BAE003FF902 /* Assets.xcassets */; };
+		F02AFE122D340BAE003FF902 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F02AFE112D340BAE003FF902 /* Preview Assets.xcassets */; };
+		F02AFE142D340BAE003FF902 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02AFE132D340BAE003FF902 /* Persistence.swift */; };
+		F02AFE172D340BAE003FF902 /* HabitPalProject.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = F02AFE152D340BAE003FF902 /* HabitPalProject.xcdatamodeld */; };
+		F02AFE212D340BAF003FF902 /* HabitPalProjectTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02AFE202D340BAF003FF902 /* HabitPalProjectTests.swift */; };
+		F02AFE2B2D340BAF003FF902 /* HabitPalProjectUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02AFE2A2D340BAF003FF902 /* HabitPalProjectUITests.swift */; };
+		F02AFE2D2D340BAF003FF902 /* HabitPalProjectUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02AFE2C2D340BAF003FF902 /* HabitPalProjectUITestsLaunchTests.swift */; };
+		F02AFE3B2D340CB7003FF902 /* HabitViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02AFE3A2D340CB7003FF902 /* HabitViewModel.swift */; };
+		F02B28FD2D45791000C0709E /* AddHabitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02B28FC2D45791000C0709E /* AddHabitView.swift */; };
+		F02B29012D63CB9200C0709E /* HabitCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02B29002D63CB9200C0709E /* HabitCard.swift */; };
+		F02B29032D63CBC900C0709E /* SymbolToggleStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02B29022D63CBC900C0709E /* SymbolToggleStyle.swift */; };
+		F02B290C2D6D360600C0709E /* GlassView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02B290B2D6D360600C0709E /* GlassView.swift */; };
+		F02B29122D6E155600C0709E /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F02B29112D6E155600C0709E /* LaunchScreen.storyboard */; };
+		F02B29152D6E28E900C0709E /* Color.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02B29142D6E28E900C0709E /* Color.swift */; };
+		F0F7DE902D34142B00270712 /* ConfettiSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = F0F7DE8F2D34142B00270712 /* ConfettiSwiftUI */; };
+		F0F7DE922D3418C900270712 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0F7DE912D3418C900270712 /* NotificationManager.swift */; };
+		F0F7DE962D341D3900270712 /* UpdateHabitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0F7DE952D341D3900270712 /* UpdateHabitView.swift */; };
+		F0F7DE982D342A9B00270712 /* NotificationSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0F7DE972D342A9B00270712 /* NotificationSettingsView.swift */; };
+		F0F7DE9D2D342CA600270712 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0F7DE9C2D342CA600270712 /* CalendarView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F02AFE1D2D340BAF003FF902 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F02AFDFF2D340BAC003FF902 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F02AFE062D340BAC003FF902;
+			remoteInfo = HabitPalProject;
+		};
+		F02AFE272D340BAF003FF902 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F02AFDFF2D340BAC003FF902 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F02AFE062D340BAC003FF902;
+			remoteInfo = HabitPalProject;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F02AFE072D340BAC003FF902 /* Habit Pal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Habit Pal.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F02AFE0A2D340BAC003FF902 /* HabitPalProjectApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitPalProjectApp.swift; sourceTree = "<group>"; };
+		F02AFE0C2D340BAC003FF902 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F02AFE0E2D340BAE003FF902 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F02AFE112D340BAE003FF902 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		F02AFE132D340BAE003FF902 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		F02AFE162D340BAE003FF902 /* HabitPalProject.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = HabitPalProject.xcdatamodel; sourceTree = "<group>"; };
+		F02AFE1C2D340BAF003FF902 /* HabitPalProjectTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HabitPalProjectTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F02AFE202D340BAF003FF902 /* HabitPalProjectTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitPalProjectTests.swift; sourceTree = "<group>"; };
+		F02AFE262D340BAF003FF902 /* HabitPalProjectUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HabitPalProjectUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F02AFE2A2D340BAF003FF902 /* HabitPalProjectUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitPalProjectUITests.swift; sourceTree = "<group>"; };
+		F02AFE2C2D340BAF003FF902 /* HabitPalProjectUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitPalProjectUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		F02AFE3A2D340CB7003FF902 /* HabitViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitViewModel.swift; sourceTree = "<group>"; };
+		F02B28FB2D44250A00C0709E /* Habit-Pal-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Habit-Pal-Info.plist"; sourceTree = "<group>"; };
+		F02B28FC2D45791000C0709E /* AddHabitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddHabitView.swift; sourceTree = "<group>"; };
+		F02B29002D63CB9200C0709E /* HabitCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitCard.swift; sourceTree = "<group>"; };
+		F02B29022D63CBC900C0709E /* SymbolToggleStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymbolToggleStyle.swift; sourceTree = "<group>"; };
+		F02B290B2D6D360600C0709E /* GlassView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassView.swift; sourceTree = "<group>"; };
+		F02B29112D6E155600C0709E /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		F02B29142D6E28E900C0709E /* Color.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Color.swift; sourceTree = "<group>"; };
+		F0F7DE912D3418C900270712 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		F0F7DE952D341D3900270712 /* UpdateHabitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateHabitView.swift; sourceTree = "<group>"; };
+		F0F7DE972D342A9B00270712 /* NotificationSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationSettingsView.swift; sourceTree = "<group>"; };
+		F0F7DE9C2D342CA600270712 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F02AFE042D340BAC003FF902 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0F7DE902D34142B00270712 /* ConfettiSwiftUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F02AFE192D340BAF003FF902 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F02AFE232D340BAF003FF902 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F02AFDFE2D340BAC003FF902 = {
+			isa = PBXGroup;
+			children = (
+				F02B28FB2D44250A00C0709E /* Habit-Pal-Info.plist */,
+				F02AFE092D340BAC003FF902 /* HabitPalProject */,
+				F02AFE1F2D340BAF003FF902 /* HabitPalProjectTests */,
+				F02AFE292D340BAF003FF902 /* HabitPalProjectUITests */,
+				F02AFE082D340BAC003FF902 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F02AFE082D340BAC003FF902 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F02AFE072D340BAC003FF902 /* Habit Pal.app */,
+				F02AFE1C2D340BAF003FF902 /* HabitPalProjectTests.xctest */,
+				F02AFE262D340BAF003FF902 /* HabitPalProjectUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F02AFE092D340BAC003FF902 /* HabitPalProject */ = {
+			isa = PBXGroup;
+			children = (
+				F0F7DE942D341D2800270712 /* View */,
+				F0F7DE932D3418CE00270712 /* NotificationCenter */,
+				F02AFE392D340CA2003FF902 /* ViewModel */,
+				F02AFE0A2D340BAC003FF902 /* HabitPalProjectApp.swift */,
+				F02AFE0E2D340BAE003FF902 /* Assets.xcassets */,
+				F02AFE132D340BAE003FF902 /* Persistence.swift */,
+				F02AFE152D340BAE003FF902 /* HabitPalProject.xcdatamodeld */,
+				F02AFE102D340BAE003FF902 /* Preview Content */,
+				F02B29112D6E155600C0709E /* LaunchScreen.storyboard */,
+			);
+			path = HabitPalProject;
+			sourceTree = "<group>";
+		};
+		F02AFE102D340BAE003FF902 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				F02AFE112D340BAE003FF902 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		F02AFE1F2D340BAF003FF902 /* HabitPalProjectTests */ = {
+			isa = PBXGroup;
+			children = (
+				F02AFE202D340BAF003FF902 /* HabitPalProjectTests.swift */,
+			);
+			path = HabitPalProjectTests;
+			sourceTree = "<group>";
+		};
+		F02AFE292D340BAF003FF902 /* HabitPalProjectUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F02AFE2A2D340BAF003FF902 /* HabitPalProjectUITests.swift */,
+				F02AFE2C2D340BAF003FF902 /* HabitPalProjectUITestsLaunchTests.swift */,
+			);
+			path = HabitPalProjectUITests;
+			sourceTree = "<group>";
+		};
+		F02AFE392D340CA2003FF902 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				F02AFE3A2D340CB7003FF902 /* HabitViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		F02B29042D63CBE200C0709E /* HomeView */ = {
+			isa = PBXGroup;
+			children = (
+				F02AFE0C2D340BAC003FF902 /* ContentView.swift */,
+				F02B29002D63CB9200C0709E /* HabitCard.swift */,
+				F0F7DE9C2D342CA600270712 /* CalendarView.swift */,
+			);
+			path = HomeView;
+			sourceTree = "<group>";
+		};
+		F02B29052D63CBF900C0709E /* AddHabitView */ = {
+			isa = PBXGroup;
+			children = (
+				F02B28FC2D45791000C0709E /* AddHabitView.swift */,
+			);
+			path = AddHabitView;
+			sourceTree = "<group>";
+		};
+		F02B29062D63CC0E00C0709E /* UpdateHabitView */ = {
+			isa = PBXGroup;
+			children = (
+				F0F7DE952D341D3900270712 /* UpdateHabitView.swift */,
+			);
+			path = UpdateHabitView;
+			sourceTree = "<group>";
+		};
+		F02B290A2D6D35F200C0709E /* UIComp */ = {
+			isa = PBXGroup;
+			children = (
+				F02B29022D63CBC900C0709E /* SymbolToggleStyle.swift */,
+				F02B290B2D6D360600C0709E /* GlassView.swift */,
+			);
+			path = UIComp;
+			sourceTree = "<group>";
+		};
+		F02B29132D6E28DA00C0709E /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				F02B29142D6E28E900C0709E /* Color.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		F0F7DE932D3418CE00270712 /* NotificationCenter */ = {
+			isa = PBXGroup;
+			children = (
+				F0F7DE912D3418C900270712 /* NotificationManager.swift */,
+				F0F7DE972D342A9B00270712 /* NotificationSettingsView.swift */,
+			);
+			path = NotificationCenter;
+			sourceTree = "<group>";
+		};
+		F0F7DE942D341D2800270712 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				F02B29132D6E28DA00C0709E /* Extensions */,
+				F02B290A2D6D35F200C0709E /* UIComp */,
+				F02B29062D63CC0E00C0709E /* UpdateHabitView */,
+				F02B29052D63CBF900C0709E /* AddHabitView */,
+				F02B29042D63CBE200C0709E /* HomeView */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F02AFE062D340BAC003FF902 /* Habit Pal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F02AFE302D340BAF003FF902 /* Build configuration list for PBXNativeTarget "Habit Pal" */;
+			buildPhases = (
+				F02AFE032D340BAC003FF902 /* Sources */,
+				F02AFE042D340BAC003FF902 /* Frameworks */,
+				F02AFE052D340BAC003FF902 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Habit Pal";
+			packageProductDependencies = (
+				F0F7DE8F2D34142B00270712 /* ConfettiSwiftUI */,
+			);
+			productName = HabitPalProject;
+			productReference = F02AFE072D340BAC003FF902 /* Habit Pal.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F02AFE1B2D340BAF003FF902 /* HabitPalProjectTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F02AFE332D340BAF003FF902 /* Build configuration list for PBXNativeTarget "HabitPalProjectTests" */;
+			buildPhases = (
+				F02AFE182D340BAF003FF902 /* Sources */,
+				F02AFE192D340BAF003FF902 /* Frameworks */,
+				F02AFE1A2D340BAF003FF902 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F02AFE1E2D340BAF003FF902 /* PBXTargetDependency */,
+			);
+			name = HabitPalProjectTests;
+			productName = HabitPalProjectTests;
+			productReference = F02AFE1C2D340BAF003FF902 /* HabitPalProjectTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F02AFE252D340BAF003FF902 /* HabitPalProjectUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F02AFE362D340BAF003FF902 /* Build configuration list for PBXNativeTarget "HabitPalProjectUITests" */;
+			buildPhases = (
+				F02AFE222D340BAF003FF902 /* Sources */,
+				F02AFE232D340BAF003FF902 /* Frameworks */,
+				F02AFE242D340BAF003FF902 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F02AFE282D340BAF003FF902 /* PBXTargetDependency */,
+			);
+			name = HabitPalProjectUITests;
+			productName = HabitPalProjectUITests;
+			productReference = F02AFE262D340BAF003FF902 /* HabitPalProjectUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F02AFDFF2D340BAC003FF902 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					F02AFE062D340BAC003FF902 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					F02AFE1B2D340BAF003FF902 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = F02AFE062D340BAC003FF902;
+					};
+					F02AFE252D340BAF003FF902 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = F02AFE062D340BAC003FF902;
+					};
+				};
+			};
+			buildConfigurationList = F02AFE022D340BAC003FF902 /* Build configuration list for PBXProject "HabitPalProject" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F02AFDFE2D340BAC003FF902;
+			packageReferences = (
+				F0F7DE8E2D3413BE00270712 /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */,
+			);
+			productRefGroup = F02AFE082D340BAC003FF902 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F02AFE062D340BAC003FF902 /* Habit Pal */,
+				F02AFE1B2D340BAF003FF902 /* HabitPalProjectTests */,
+				F02AFE252D340BAF003FF902 /* HabitPalProjectUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F02AFE052D340BAC003FF902 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F02B29122D6E155600C0709E /* LaunchScreen.storyboard in Resources */,
+				F02AFE122D340BAE003FF902 /* Preview Assets.xcassets in Resources */,
+				F02AFE0F2D340BAE003FF902 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F02AFE1A2D340BAF003FF902 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F02AFE242D340BAF003FF902 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F02AFE032D340BAC003FF902 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F02B290C2D6D360600C0709E /* GlassView.swift in Sources */,
+				F0F7DE962D341D3900270712 /* UpdateHabitView.swift in Sources */,
+				F0F7DE922D3418C900270712 /* NotificationManager.swift in Sources */,
+				F02AFE172D340BAE003FF902 /* HabitPalProject.xcdatamodeld in Sources */,
+				F02AFE142D340BAE003FF902 /* Persistence.swift in Sources */,
+				F0F7DE982D342A9B00270712 /* NotificationSettingsView.swift in Sources */,
+				F0F7DE9D2D342CA600270712 /* CalendarView.swift in Sources */,
+				F02AFE3B2D340CB7003FF902 /* HabitViewModel.swift in Sources */,
+				F02B29012D63CB9200C0709E /* HabitCard.swift in Sources */,
+				F02B29152D6E28E900C0709E /* Color.swift in Sources */,
+				F02AFE0D2D340BAC003FF902 /* ContentView.swift in Sources */,
+				F02AFE0B2D340BAC003FF902 /* HabitPalProjectApp.swift in Sources */,
+				F02B28FD2D45791000C0709E /* AddHabitView.swift in Sources */,
+				F02B29032D63CBC900C0709E /* SymbolToggleStyle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F02AFE182D340BAF003FF902 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F02AFE212D340BAF003FF902 /* HabitPalProjectTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F02AFE222D340BAF003FF902 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F02AFE2B2D340BAF003FF902 /* HabitPalProjectUITests.swift in Sources */,
+				F02AFE2D2D340BAF003FF902 /* HabitPalProjectUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F02AFE1E2D340BAF003FF902 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F02AFE062D340BAC003FF902 /* Habit Pal */;
+			targetProxy = F02AFE1D2D340BAF003FF902 /* PBXContainerItemProxy */;
+		};
+		F02AFE282D340BAF003FF902 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F02AFE062D340BAC003FF902 /* Habit Pal */;
+			targetProxy = F02AFE272D340BAF003FF902 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F02AFE2E2D340BAF003FF902 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F02AFE2F2D340BAF003FF902 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F02AFE312D340BAF003FF902 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"HabitPalProject/Preview Content\"";
+				DEVELOPMENT_TEAM = 5ZQRL86N6F;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Habit-Pal-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.application.HabitPalProject;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F02AFE322D340BAF003FF902 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"HabitPalProject/Preview Content\"";
+				DEVELOPMENT_TEAM = 5ZQRL86N6F;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Habit-Pal-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.application.HabitPalProject;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F02AFE342D340BAF003FF902 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72N2689J99;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.application.HabitPalProjectTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HabitPalProject.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HabitPalProject";
+			};
+			name = Debug;
+		};
+		F02AFE352D340BAF003FF902 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72N2689J99;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.application.HabitPalProjectTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HabitPalProject.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HabitPalProject";
+			};
+			name = Release;
+		};
+		F02AFE372D340BAF003FF902 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72N2689J99;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.application.HabitPalProjectUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HabitPalProject;
+			};
+			name = Debug;
+		};
+		F02AFE382D340BAF003FF902 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72N2689J99;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.application.HabitPalProjectUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HabitPalProject;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F02AFE022D340BAC003FF902 /* Build configuration list for PBXProject "HabitPalProject" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F02AFE2E2D340BAF003FF902 /* Debug */,
+				F02AFE2F2D340BAF003FF902 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F02AFE302D340BAF003FF902 /* Build configuration list for PBXNativeTarget "Habit Pal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F02AFE312D340BAF003FF902 /* Debug */,
+				F02AFE322D340BAF003FF902 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F02AFE332D340BAF003FF902 /* Build configuration list for PBXNativeTarget "HabitPalProjectTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F02AFE342D340BAF003FF902 /* Debug */,
+				F02AFE352D340BAF003FF902 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F02AFE362D340BAF003FF902 /* Build configuration list for PBXNativeTarget "HabitPalProjectUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F02AFE372D340BAF003FF902 /* Debug */,
+				F02AFE382D340BAF003FF902 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F0F7DE8E2D3413BE00270712 /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/simibac/ConfettiSwiftUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F0F7DE8F2D34142B00270712 /* ConfettiSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F0F7DE8E2D3413BE00270712 /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */;
+			productName = ConfettiSwiftUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		F02AFE152D340BAE003FF902 /* HabitPalProject.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				F02AFE162D340BAE003FF902 /* HabitPalProject.xcdatamodel */,
+			);
+			currentVersion = F02AFE162D340BAE003FF902 /* HabitPalProject.xcdatamodel */;
+			path = HabitPalProject.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = F02AFDFF2D340BAC003FF902 /* Project object */;
+}
