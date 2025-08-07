@@ -16,8 +16,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "F02AFE062D340BAC003FF902"
-               BuildableName = "Habit Pal.app"
-               BlueprintName = "Habit Pal"
+               BuildableName = "Habit Owl.app"
+               BlueprintName = "Habit Owl"
                ReferencedContainer = "container:HabitPalProject.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -69,8 +69,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "F02AFE062D340BAC003FF902"
-            BuildableName = "Habit Pal.app"
-            BlueprintName = "Habit Pal"
+            BuildableName = "Habit Owl.app"
+            BlueprintName = "Habit Owl"
             ReferencedContainer = "container:HabitPalProject.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
@@ -86,8 +86,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "F02AFE062D340BAC003FF902"
-            BuildableName = "Habit Pal.app"
-            BlueprintName = "Habit Pal"
+            BuildableName = "Habit Owl.app"
+            BlueprintName = "Habit Owl"
             ReferencedContainer = "container:HabitPalProject.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
